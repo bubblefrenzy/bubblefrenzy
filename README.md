@@ -1,6 +1,6 @@
 <div align="center">
 
-![Visitors](https://api.visitorbadge.io/api/visitors?path=bubblefrenzy&label=Residents&labelColor=%23c0cece&countColor=%238e9faa&labelStyle=none)
+![Visitors](https://api.visitorbadge.io/api/visitors?path=bubblefrenzy&label=VIEWERS&labelColor=%23f9ffe8&countColor=%234e6f9c)
 
 <table>
   <tr>
