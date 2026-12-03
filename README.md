@@ -19,22 +19,22 @@
 <details closed>
   <summary> ${{\color{#89d8af} ♠}} $</summary>
 <br>
-  $\color{#ccd5c7}{\textsf{> Avoidant, Mainly sticking with friends on this game}}$
+  $\color{#e9ffba}{\textsf{> Avoidant, Mainly sticking with friends on this game}}$
 <br>
 <br>
-   $\color{#e2e7e6}{\textsf{> Interactions can be made with extreme caution}}$
+   $\color{#e9ffba}{\textsf{> Interactions can be made with extreme caution}}$
 <br>
 <br>
-  $\color{#ccd5c7}{\textsf{> I don't initiate conversations first unless you're one of the few}}$
+  $\color{#61ca8c}{\textsf{> I don't initiate conversations first unless you're one of the few}}$
 <br>
-  $\color{#ccd5c7}{\textsf{people I  feel most comfortable with.}}$
-<br>
-<br>
-   $\color{#e2e7e6}{\textsf{> I am a fluctuation of emotions, keep that in mind}}$
+  $\color{#61ca8c}{\textsf{people I  feel most comfortable with.}}$
 <br>
 <br>
+   $\color{#007f7e}{\textsf{> I am a fluctuation of emotions, keep that in mind}}$
 <br>
-  $\color{#c5d483}{\textsf{> More info is available on my strawpage}}$
+<br>
+<br>
+  $\color{#007f7e}{\textsf{> More info is available on my strawpage}}$
 <br>
 <br>
 <br>
