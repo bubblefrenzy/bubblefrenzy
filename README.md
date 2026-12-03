@@ -5,11 +5,11 @@
 <table>
   <tr>
     <th>
-      <img src="https://media.tenor.com/REx0kAPDghAAAAAi/ralsei-flower.gif" alt="" width="200"/><br>
+      <img src="https://file.garden/akdyLFp1FDtnmq6d/beeg.png" alt="" width="500"/><br>
       <br>
-      $\color{#89d8af}{\textsf{「 Ace / Annus 」}}$ <br>
-      $\color{#97d4c4}{\textsf{They / Them }}$ <br>
-      $\color{#a0bed5}{\textsf{⤷ 20 yrs of age }}$ <br>
+      $\color{#f9ffe8}{\textsf{「 Ace / Annus 」}}$ <br>
+      $\color{#4e6f9c}{\textsf{They / Them }}$ <br>
+      $\color{#423f63}{\textsf{⤷ 20 yrs of age }}$ <br>
       <br>
 
 </th>
