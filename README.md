@@ -7,7 +7,7 @@
     <th>
       <img src="https://file.garden/akdyLFp1FDtnmq6d/beeg.png" alt="" width="500"/><br>
       <br>
-      $\color{#f9ffe8}{\textsf{「 Ace / Annus 」}}$ <br>
+      $\color{#f9ffe8}{\textsf{「 Ace / Annus / Variable 」}}$ <br>
       $\color{#4e6f9c}{\textsf{They / Them }}$ <br>
       $\color{#423f63}{\textsf{⤷ 20 yrs of age }}$ <br>
       <br>
