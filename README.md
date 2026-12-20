@@ -22,7 +22,7 @@
   $\color{#e9ffba}{\textsf{> OSDD SYS, IWECare}}$
 <br>
 <br>
-   $\color{#e9ffba}{\textsf{> Mostly avoidant}}$
+   $\color{#e9ffba}{\textsf{> DNI -16}}$
 <br>
 <br>
   $\color{#61ca8c}{\textsf{> I don't initiate conversations first unless you're one of the few}}$
