@@ -19,10 +19,10 @@
 <details closed>
   <summary> ${{\color{#89d8af} ♠}} $</summary>
 <br>
-  $\color{#e9ffba}{\textsf{> Avoidant, Mainly sticking with friends on this game}}$
+  $\color{#e9ffba}{\textsf{> OSDD SYS, IWECare}}$
 <br>
 <br>
-   $\color{#e9ffba}{\textsf{> Interactions can be made with extreme caution}}$
+   $\color{#e9ffba}{\textsf{> Mostly avoidant}}$
 <br>
 <br>
   $\color{#61ca8c}{\textsf{> I don't initiate conversations first unless you're one of the few}}$
