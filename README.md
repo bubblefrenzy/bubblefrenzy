@@ -19,7 +19,7 @@
 <details closed>
   <summary> ${{\color{#89d8af} ♠}} $</summary>
 <br>
-  $\color{#e9ffba}{\textsf{> OSDD SYS, IWECare}}$
+  $\color{#e9ffba}{\textsf{> OSDD-1B, IWECare}}$
 <br>
 <br>
    $\color{#e9ffba}{\textsf{> DNI -16}}$
